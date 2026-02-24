@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f1117;
+  --card: #1a1d27;
+  --border: #2a2d3e;
+  --nvidia: #76b900;
+  --blue50: #00a9e0;
+  --amber: #f5a623;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-mono { font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+
+/* scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #3a3d52; border-radius: 3px; }
+
+/* table */
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.data-table th {
+  background: #0d1b2e;
+  color: var(--blue50);
+  padding: 8px 12px;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--border);
+  font-weight: 600;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.data-table td {
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.data-table tr:hover td { background: #1e2d45; }
+
+/* pill badges */
+.badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 9999px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.badge-green  { background: #1a3a22; color: #4ade80; }
+.badge-yellow { background: #3a2e10; color: #fbbf24; }
+.badge-red    { background: #3a1010; color: #f87171; }
+.badge-gray   { background: #2a2d3e; color: #9ca3af; }
+
+/* recharts overrides */
+.recharts-cartesian-axis-tick text { fill: #9ca3af !important; font-size: 11px; }
+.recharts-legend-item-text { color: #d1d5db !important; font-size: 11px; }
+.recharts-tooltip-wrapper { outline: none !important; }
